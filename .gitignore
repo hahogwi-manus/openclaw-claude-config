@@ -1,0 +1,8 @@
+# Sensitive files
+claude/config.json
+*.key
+*.secret
+
+# Temp files
+*.tmp
+*.log
